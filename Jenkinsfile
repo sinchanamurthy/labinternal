@@ -11,7 +11,7 @@ pipeline {
 
         stage('Build & Execute Script') {
             steps {
-                echo 'Running test.py...'
+                echo 'Running first.py...'
                 bat 'python first.py'
             }
         }
